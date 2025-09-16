@@ -1,0 +1,29 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+
+# Virtual environment
+venv/
+ENV/
+env/
+
+# Django
+*.sqlite3
+
+# Static & media
+/staticfiles/
+/media/
+
+# Environment variables
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Mac
+.DS_Store
